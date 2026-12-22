@@ -1,0 +1,2 @@
+# Pallace Decor
+Versão inicial de apresentação em Next.js. Executar npm install e npm run dev. Antes da publicação, confirmar catálogo, domínio, contatos e imagens oficiais. As ilustrações CSS são provisórias. Não há painel administrativo nem integração de contato nesta versão.
